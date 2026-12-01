@@ -26,3 +26,4 @@ Publications
 7. [Oriented paths with few direction flips are tournament anti-Sidorenko](https://arxiv.org/abs/2609.14655) (with Yupeng Lin), submitted.
 8. [Elementary proofs of commonality of the house graph and $K_4$ with one edge subdivided](https://arxiv.org/abs/2610.20149) (solo paper), submitted.
 9. [An entropy proof of the commonality of apices of trees](https://arxiv.org/abs/2610.29469) (solo paper), submitted.
+10. [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902) (with Yulin Hu), submitted.
