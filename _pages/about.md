@@ -29,4 +29,4 @@ Publications
 10. [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902) (with Yulin Hu), submitted.
 
 
-For more unpublished works, see [Mathematics-proofs-leans](https://github.com/mathsch1997/Mathematics-proofs-leans) 
+For several unpublished works(drafts, Lean formal verification code and other things), see [Mathematics-proofs-leans](https://github.com/mathsch1997/Mathematics-proofs-leans) 
