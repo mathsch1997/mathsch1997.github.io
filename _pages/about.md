@@ -23,12 +23,12 @@ Publications
 4. [Kohayakawa-Nagle-Rödl-Schacht conjecture for subdivisions](https://arxiv.org/abs/2407.10861) (with Yupeng Lin and [Jie Ma](http://staff.ustc.edu.cn/~jiema/)), SIAM J. Discrete Math, to appear.
 5. [Maximizing alternating paths via entropy](https://arxiv.org/abs/2505.03903) (with [Felix Christian Clemen](https://sites.google.com/view/felix-christian-clemen/) and [Jonathan A. Noel](https://jonathannoel.ca/)), submitted.
 6. [On tournament anti-Sidorenko orientations of trees](https://arxiv.org/abs/2605.14138) (with [Felix Christian Clemen](https://sites.google.com/view/felix-christian-clemen/) and [Jonathan A. Noel](https://jonathannoel.ca/)), submitted.
-7. [Oriented paths with few direction flips are tournament anti-Sidorenko](https://arxiv.org/abs/2609.14655) (with Yupeng Lin), preprint.
-8. [Elementary proofs of commonality of the house graph and $K_4$ with one edge subdivided](https://arxiv.org/abs/2610.20149) (solo paper), submitted.
+7. [Oriented paths with few direction flips are tournament anti-Sidorenko](https://arxiv.org/abs/2609.14655) (with Yupeng Lin), preprint (Human--AI).
+8. [Elementary proofs of commonality of the house graph and $K_4$ with one edge subdivided](https://arxiv.org/abs/2610.20149) (solo paper), submitted (Human--AI).
 9. [An entropy proof of the commonality of apices of trees](https://arxiv.org/abs/2610.29469) (solo paper), submitted.
-10. [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902) (with Yulin Hu), preprint.
-11. [Ramsey multiplicity of odd wheels](https://arxiv.org/abs/2612.21101) (solo paper), preprint.
-12. [Common and Strongly Common Graphs with Prescribed Girth, Chromatic Number and Connectivity](https://hexagonmath.org/2612.05846v1) (with Yupeng Lin), preprint.
+10. [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902) (with Yulin Hu), preprint (AI).
+11. [Ramsey multiplicity of odd wheels](https://arxiv.org/abs/2612.21101) (solo paper), preprint (AI).
+12. [Common and strongly Common graphs with prescribed girth, chromatic number and connectivity](https://hexagonmath.org/2612.05846v1) (with Yupeng Lin), preprint (AI, Hexagon).
 
 
 For several unpublished works(drafts, Lean formal verification code and other things), see [Mathematics-proofs-leans](https://github.com/mathsch1997/Mathematics-proofs-leans) 
