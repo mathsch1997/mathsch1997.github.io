@@ -28,6 +28,7 @@ Publications
 9. [An entropy proof of the commonality of apices of trees](https://arxiv.org/abs/2610.29469) (solo paper), submitted.
 10. [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902) (with Yulin Hu), preprint.
 11. [Ramsey multiplicity of odd wheels](https://arxiv.org/abs/2612.21101) (solo paper), preprint.
+12. [Common and Strongly Common Graphs with Prescribed Girth, Chromatic Number and Connectivity](https://hexagonmath.org/2612.05846v1) (with Yupeng Lin), preprint.
 
 
 For several unpublished works(drafts, Lean formal verification code and other things), see [Mathematics-proofs-leans](https://github.com/mathsch1997/Mathematics-proofs-leans) 
