@@ -24,7 +24,7 @@ Publications
 5. [Maximizing alternating paths via entropy](https://arxiv.org/abs/2505.03903) (with [Felix Christian Clemen](https://sites.google.com/view/felix-christian-clemen/) and [Jonathan A. Noel](https://jonathannoel.ca/)), submitted.
 6. [On tournament anti-Sidorenko orientations of trees](https://arxiv.org/abs/2605.14138) (with [Felix Christian Clemen](https://sites.google.com/view/felix-christian-clemen/) and [Jonathan A. Noel](https://jonathannoel.ca/)), submitted.
 7. [Oriented paths with few direction flips are tournament anti-Sidorenko](https://arxiv.org/abs/2609.14655) (with Yupeng Lin), preprint, [Lean](https://github.com/mathsch1997/Mathematics-proofs-leans/blob/main/DirectionFlipsV2-Lean.zip).
-8. [Elementary proofs of commonality of the house graph and $K_4$ with one edge subdivided](https://arxiv.org/abs/2610.20149) (solo paper), submitted.
+8. [Elementary proofs of commonality of the house graph and $K_4$ with one edge subdivided](https://arxiv.org/abs/2610.20149) (solo paper), submitted, [Lean](https://github.com/mathsch1997/Mathematics-proofs-leans/blob/main/HouseCommon-Lean.zip).
 9. [An entropy proof of the commonality of apices of trees](https://arxiv.org/abs/2610.29469) (solo paper), submitted, [Lean](https://github.com/mathsch1997/Mathematics-proofs-leans/blob/main/ApexTrees-Lean.zip).
 10. [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902) (with Yulin Hu), preprint, [Lean](https://github.com/mathsch1997/Mathematics-proofs-leans/blob/main/edge-ideal-regularity-lean.zip).
 11. [Ramsey multiplicity of odd wheels](https://arxiv.org/abs/2612.21101) (solo paper), preprint, [Lean](https://github.com/mathsch1997/Mathematics-proofs-leans/blob/main/OddWheels-Standalone.rar).
